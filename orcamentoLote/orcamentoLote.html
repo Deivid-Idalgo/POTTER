@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orçamento de lote | Potter</title>
+    <link rel="stylesheet" href="orcamentoLote.css">
+</head>
+
+<body>
+
+    <!-- "nao-imprimir" = não aparece no PDF -->
+    <header class="cabecalho nao-imprimir">
+        <a href="../Principal/principal.html">
+            <img class="logo" src="../Principal/imgsPrincipal/LogotipoPOTTER.png" alt="Potter">
+        </a>
+    </header>
+
+    <main>
+
+        <!-- O DOCUMENTO: é só esta parte que vai para o PDF (montado pelo orcamentoLote.js) -->
+        <article class="documento" id="documento"></article>
+
+        <!-- Identidade e botões (montados pelo orcamentoLote.js) -->
+        <section class="acoes nao-imprimir" id="acoes"></section>
+
+    </main>
+
+    <script src="orcamentoLote.js"></script>
+
+</body>
+
+</html>

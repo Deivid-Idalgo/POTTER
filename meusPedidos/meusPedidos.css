@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #0F2A22;
+    background-image: url(../imgsFundo/fundoPedidos.svg);
+    background-size: cover;
+    background-attachment: fixed;
+    color: #F3E6CC;
+    font-family: Georgia, serif;
+    min-height: 100vh; /* a página ocupa no mínimo a tela toda, para o fundo não acabar no meio */
+}
+
+.cabecalho {
+    padding: 20px 8%;
+    background-color: rgba(7, 15, 12, 0.9);
+    border-bottom: 1px solid #3A5A4C;
+}
+
+.logo {
+    width: 170px;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+h1 {
+    font-weight: normal;
+    color: #D9B56A;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #3A5A4C;
+}
+
+/* Cada pedido é um cartão */
+.pedido {
+    margin-bottom: 30px;
+    padding: 20px 25px;
+    border: 1px solid #3A5A4C;
+    border-radius: 12px;
+    background-color: #13342A;
+}
+
+/* Topo do cartão: número do pedido e situação */
+.topo-pedido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topo-pedido h2 {
+    margin: 0;
+    font-weight: normal;
+}
+
+.situacao {
+    padding: 6px 16px;
+    border-radius: 20px;
+    background-color: #D9B56A;
+    color: #0F2A22;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+/* Datas, endereço e pagamento */
+.detalhes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px 30px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.detalhes span {
+    color: #A9B5AA;
+}
+
+/* Tabela de produtos */
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+}
+
+th,
+td {
+    padding: 10px 8px;
+    text-align: left;
+    border-bottom: 1px solid #3A5A4C;
+}
+
+th {
+    color: #A9B5AA;
+    font-weight: normal;
+}
+
+td img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 6px;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.total-pedido {
+    text-align: right;
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.desconto-pedido {
+    margin-bottom: 0;
+    text-align: right;
+    color: #8FD3A8;
+    font-family: Arial, sans-serif;
+}

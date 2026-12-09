@@ -16,9 +16,21 @@
 
             <img src="../perssonalização/persso.img/LogotipoPOTTER.png" alt="Logo POTTER" class="logo">
 
-        <a href="../Principal/principal.html">
-            <h3>voltar</h3>
-        </a>
+        <div class="lado-direito">
+
+            <!-- Mensagens: abre as propostas de orçamento -->
+            <a href="../propostas/propostas.html" class="icone-mensagens" title="Propostas de orçamento">
+                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="M3 7l9 6 9-6" />
+                </svg>
+            </a>
+
+            <a href="../Principal/principal.html">
+                <h3>voltar</h3>
+            </a>
+
+        </div>
 
 
     </header>
@@ -30,11 +42,12 @@
         <section class="banner-personalizacao">
 
             <div class="texto-banner">
-                <h1>Personalize seu produto</h1>
+                <!-- Os ids servem para o JS trocar os textos no modo Grandes lotes -->
+                <h1 id="tituloPagina">Personalize seu produto</h1>
 
-                <span>TRANSFORME SUA IDEIA EM REALIDADE</span>
+                <span id="subtituloPagina">TRANSFORME SUA IDEIA EM REALIDADE</span>
 
-                <p>
+                <p id="textoPagina">
                     Envie uma imagem, descreva o que deseja
                     e nos conte as características do seu
                     item personalizado.
@@ -49,7 +62,7 @@
         <!-- FORMULÁRIO -->
         <section class="area-personalizacao">
 
-            <form id="formPersonalizacao">
+            <form id="formPersonalizacao" onsubmit="enviarPersonalizado(event)">
 
                 <div class="conteudo-formulario">
 
@@ -78,6 +91,22 @@
 
                         </div>
 
+
+                        <!-- PROJETO 3D PRONTO: botão separado para quem já tem o modelo -->
+                        <div class="projeto-pronto">
+
+                            <p>Já tem o modelo 3D?</p>
+
+                            <label for="projeto3D" class="botao-projeto">
+                                Enviar projeto 3D pronto
+                            </label>
+
+                            <input type="file" id="projeto3D" name="projeto3D" accept=".stl, .obj, .3mf">
+
+                            <span class="formatos">Formatos aceitos: STL, OBJ ou 3MF</span>
+
+                        </div>
+
                     </div>
 
 
@@ -100,40 +129,29 @@
 
                             <div class="campos-caracteristicas">
 
-                                <!-- COR -->
-                                <div class="campo">
-
-                                    <label for="cor">Cor desejada</label>
-
-                                    <select id="cor" name="cor">
-                                        <option value="">Selecione uma cor</option>
-                                        <option value="Preto">Preto</option>
-                                        <option value="Branco">Branco</option>
-                                        <option value="Verde">Verde</option>
-                                        <option value="Vermelho">Vermelho</option>
-                                        <option value="Azul">Azul</option>
-                                        <option value="Amarelo">Amarelo</option>
-                                        <option value="Outra">Outra</option>
-                                    </select>
-
-                                </div>
-
-
+                                <!-- TAMANHO: de 5 em 5 cm, até 50 cm -->
                                 <div class="campo">
 
                                     <label for="tamanho">Tamanho</label>
 
                                     <select id="tamanho" name="tamanho">
                                         <option value="">Selecione um tamanho</option>
-                                        <option value="Pequeno">Pequeno</option>
-                                        <option value="Médio">Médio</option>
-                                        <option value="Grande">Grande</option>
-                                        <option value="Personalizado">Personalizado</option>
+                                        <option value="5">5 cm</option>
+                                        <option value="10">10 cm</option>
+                                        <option value="15">15 cm</option>
+                                        <option value="20">20 cm</option>
+                                        <option value="25">25 cm</option>
+                                        <option value="30">30 cm</option>
+                                        <option value="35">35 cm</option>
+                                        <option value="40">40 cm</option>
+                                        <option value="45">45 cm</option>
+                                        <option value="50">50 cm</option>
                                     </select>
 
                                 </div>
 
 
+                                <!-- MATERIAL -->
                                 <div class="campo">
 
                                     <label for="material">Material</label>
@@ -145,6 +163,18 @@
                                         <option value="PETG">PETG</option>
                                         <option value="Outro">Outro</option>
                                     </select>
+
+                                </div>
+
+
+                                <!-- QUANTIDADE: de 1 a 49 normal; no modo Grandes lotes, a partir de 50 -->
+                                <div class="campo">
+
+                                    <label for="quantidade">Quantidade</label>
+
+                                    <input type="number" id="quantidade" name="quantidade" min="1" max="49" value="1">
+
+                                    <small id="avisoQuantidade">De 1 a 49 unidades</small>
 
                                 </div>
 
@@ -175,6 +205,8 @@
         </section>
 
     </main>
+
+    <script src="perssonalização.js"></script>
 
 </body>
 

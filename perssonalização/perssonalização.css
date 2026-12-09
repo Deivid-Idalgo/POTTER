@@ -172,6 +172,41 @@ a {
     display: none;
 }
 
+/* Botão separado para enviar um projeto 3D pronto */
+.projeto-pronto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 25px;
+    padding-top: 25px;
+    border-top: 1px solid #526054;
+}
+
+.projeto-pronto p {
+    font-family: Georgia, serif;
+    font-size: 17px;
+}
+
+.botao-projeto {
+    width: 100%;
+    padding: 14px;
+    text-align: center;
+    background-color: #F8D794;
+    color: #111A19;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-projeto:hover {
+    background-color: #e9bd6d;
+}
+
+#projeto3D {
+    display: none;
+}
+
 .formatos {
     text-align: center;
     color: #999b91;
@@ -293,4 +328,39 @@ a {
 .area-envio p {
     color: #c5a15d;
     font-size: 14px;
+}
+/* Lado direito do cabeçalho: ícone de mensagens e botão voltar */
+.lado-direito {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.icone-mensagens {
+    display: flex;
+    color: #F8D794;
+}
+
+.icone-mensagens:hover {
+    color: #F8F4DF;
+}
+
+/* Campo de quantidade (mesmo visual dos selects) */
+.campo input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #0b1915;
+    color: #d9d9d0;
+    border: 1px solid #526054;
+    border-radius: 9px;
+    outline: none;
+}
+
+.campo input[type="number"]:focus {
+    border-color: #F8D794;
+}
+
+.campo small {
+    color: #999b91;
+    font-size: 12px;
 }

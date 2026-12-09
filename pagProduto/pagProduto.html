@@ -86,7 +86,7 @@
                     </select>
                 </div>
 
-                <button type="button" class="botao-comprar">Comprar agora</button>
+                <button type="button" class="botao-comprar" onclick="comprarAgora()">Comprar agora</button>
                 <button type="button" class="botao-carrinho" onclick="adicionarCarrinho()">Adicionar ao carrinho</button>
 
             </div>
@@ -98,11 +98,11 @@
 
             <h2>Comentários</h2>
 
-            <textarea placeholder="Escreva seu comentário..."></textarea>
-            <button type="button" class="botao-comentar">Comentar</button>
+            <textarea id="textoComentario" placeholder="Escreva seu comentário..." maxlength="500"></textarea>
+            <button type="button" class="botao-comentar" onclick="comentar()">Comentar</button>
 
-            <!-- Aqui vão aparecer os comentários -->
-            <div class="lista-comentarios"></div>
+            <!-- Aqui vão aparecer os comentários (colocados pelo pagProduto.js) -->
+            <div class="lista-comentarios" id="listaComentarios"></div>
 
         </section>
 

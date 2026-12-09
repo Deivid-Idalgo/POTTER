@@ -2,22 +2,22 @@
     box-sizing: border-box;
 }
 
+/* Mesmas cores das páginas de produto, carrinho e pedidos */
 body {
     margin: 0;
-    background-color: #050E0C;
+    background-color: #0F2A22;
+    color: #F3E6CC;
+    font-family: Georgia, serif;
     min-height: 100vh;
 }
 
 .cabecario {
-    height: 100px;
-    padding: 30px;
-    border-bottom: 1px solid #877C5C;
-    display: flex;
-    align-items: center;
+    padding: 20px 8%;
+    border-bottom: 1px solid #3A5A4C;
 }
 
 .logo {
-    width: 200px;
+    width: 170px;
 }
 
 main {
@@ -27,7 +27,7 @@ main {
 }
 
 h1 {
-    color: #F8E9CC;
+    color: #D9B56A;
     font-size: 30px;
     font-weight: normal;
     text-align: center;
@@ -44,10 +44,15 @@ h1 {
 .produto {
     display: block;
     text-decoration: none;
-    background: rgba(167, 90, 18, 0.5);
-    border: 1px solid #63380f;
-    border-radius: 9px;
+    background-color: #13342A;
+    border: 1px solid #3A5A4C;
+    border-radius: 10px;
     overflow: hidden;
+}
+
+/* Quando o mouse passa, a borda fica dourada */
+.produto:hover {
+    border-color: #D9B56A;
 }
 
 .produto img {
@@ -62,14 +67,15 @@ h1 {
 }
 
 .nome-produto {
-    color: #17211b;
-    font-size: 14px;
+    color: #F3E6CC;
+    font-size: 15px;
     font-weight: normal;
     margin: 0 0 10px;
 }
 
 .preco-produto {
-    color: #07140f;
-    font-size: 25px;
+    color: #D9B56A;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
     font-weight: bold;
 }

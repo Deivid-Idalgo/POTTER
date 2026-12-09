@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Potter</title>
     <link rel="stylesheet" href="estilizaçãoPrincipal.css">
+    <link rel="stylesheet" href="carrossel.css">
 </head>
 
 <body>
@@ -29,6 +30,23 @@
                     </button>
                 </div>
 
+                <!-- Mensagens: ícone de envelope, abre as propostas de orçamento -->
+                <a href="../propostas/propostas.html" class="icone-mensagens" title="Propostas de orçamento">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="5" width="18" height="14" rx="2" />
+                        <path d="M3 7l9 6 9-6" />
+                    </svg>
+                </a>
+
+                <!-- Meus pedidos: ícone de caixa, abre a página de pedidos -->
+                <a href="../meusPedidos/meusPedidos.html" class="link-pedidos" title="Meus pedidos">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z" />
+                        <path d="M3 7.5 12 12l9-4.5" />
+                        <path d="M12 12v9" />
+                    </svg>
+                </a>
+
                 <!-- Carrinho: abre a página do carrinho -->
                 <a href="../carrinho/carrinho.html" class="icone-carrinho">
                     <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -43,9 +61,32 @@
     </header>
 
     <main>
+        <!-- BANNER com carrossel (estilo em carrossel.css, funcionamento em carrossel.js) -->
         <div class="banner">
+
+            <!-- Imagens: a primeira começa com "ativo" (aparecendo) -->
+            <img class="slide ativo" src="imgsPrincipal/banner.png" alt="">
+            <img class="slide" src="imgsPrincipal/bannerVaso.webp" alt="">
+            <img class="slide" src="imgsPrincipal/bannerXadrez.webp" alt="">
+            <img class="slide" src="imgsPrincipal/bannerBarco.webp" alt="">
+            <img class="slide" src="imgsPrincipal/bannerFigura.webp" alt="">
+
             <h1>Suas ideias em novas <br> dimenções</h1>
             <h3>Acesse a nossos produtos ou crie e perssonalize!</h3>
+
+            <!-- Setas -->
+            <button type="button" class="seta seta-esquerda" onclick="mudarSlide(-1)">‹</button>
+            <button type="button" class="seta seta-direita" onclick="mudarSlide(1)">›</button>
+
+            <!-- Bolinhas: uma para cada imagem -->
+            <div class="bolinhas">
+                <span class="bolinha ativo" onclick="mostrarSlide(0)"></span>
+                <span class="bolinha" onclick="mostrarSlide(1)"></span>
+                <span class="bolinha" onclick="mostrarSlide(2)"></span>
+                <span class="bolinha" onclick="mostrarSlide(3)"></span>
+                <span class="bolinha" onclick="mostrarSlide(4)"></span>
+            </div>
+
         </div>
 
         <section class="servicos">
@@ -66,7 +107,8 @@
                 </a>
                 
                 <div class="card lotes">
-                    <a href="lotes.html">
+                    <!-- Grandes lotes: abre a mesma página de personalizar, no modo lote -->
+                    <a href="../perssonalização/perssonalização.html?lote=1">
                     <img src="../Principal/imgsPrincipal/loteimpressão.png" alt="Chaveiros impressos em 3D">
 
                     <div class="conteudo">
@@ -267,6 +309,7 @@
 
     <script src="script.js"></script>
     <script src="catalogo.js"></script>
+    <script src="carrossel.js"></script>
 
 </body>
 

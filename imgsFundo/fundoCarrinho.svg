@@ -1,0 +1,75 @@
+<!-- Fundo do carrinho, no estilo do Login e do Cadastro.
+     A cor dos círculos é a do gradiente "destaque" abaixo:
+       carrinho = dourado | compra = terracota | pedidos = verde wasabi -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+    <defs>
+        <!-- Fundo: quase preto, um pouco mais claro no meio -->
+        <radialGradient id="luz" cx="50%" cy="45%" r="70%">
+            <stop offset="0%" stop-color="#11221B" />
+            <stop offset="100%" stop-color="#070F0C" />
+        </radialGradient>
+
+        <!-- Cor dos círculos -->
+        <linearGradient id="destaque" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#D9B06E" />
+            <stop offset="100%" stop-color="#9C7340" />
+        </linearGradient>
+
+        <!-- Cor das formas verdes dos cantos -->
+        <linearGradient id="verde" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#3A5A44" />
+            <stop offset="100%" stop-color="#22382A" />
+        </linearGradient>
+
+        <!-- Textura de papel nos círculos e formas -->
+        <filter id="textura">
+            <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" result="ruido" />
+            <feColorMatrix in="ruido" type="saturate" values="0" result="cinza" />
+            <feComposite in="cinza" in2="SourceGraphic" operator="in" result="recorte" />
+            <feBlend in="SourceGraphic" in2="recorte" mode="multiply" />
+        </filter>
+    </defs>
+
+    <!-- Fundo -->
+    <rect width="1600" height="900" fill="url(#luz)" />
+
+    <!-- ===== LADO ESQUERDO ===== -->
+    <!-- Forma verde no canto de cima -->
+    <path d="M0 0 H240 L120 120 Q104 136 82 136 H0 Z" fill="url(#verde)" filter="url(#textura)" />
+
+    <!-- Círculo saindo pela borda -->
+    <circle cx="0" cy="285" r="115" fill="url(#destaque)" filter="url(#textura)" />
+
+    <!-- Linha dourada com cantos cortados -->
+    <path d="M370 0 L150 220 V350 Q150 366 139 377 L0 516" fill="none" stroke="#C9A56A" stroke-width="1.4" opacity="0.8" />
+
+    <!-- Cubo de arame -->
+    <g fill="none" stroke="#C9A56A" stroke-width="1" opacity="0.55">
+        <path d="M95 600 L178 648 V744 L95 792 L12 744 V648 Z" />
+        <path d="M12 648 L95 696 L178 648 M95 696 V792" />
+        <path d="M53 624 L136 672 V768 M137 624 L54 672 V768" opacity="0.5" />
+    </g>
+    <path d="M0 900 L215 685 V560" fill="none" stroke="#C9A56A" stroke-width="1" opacity="0.5" />
+
+    <!-- ===== LADO DIREITO ===== -->
+    <!-- Moldura de hexágono, como a janela da foto no Login -->
+    <path d="M1600 20 L1345 245 Q1330 258 1330 278 V622 Q1330 642 1345 655 L1600 880"
+          fill="#0C1813" stroke="#C9A56A" stroke-width="1.4" opacity="0.9" />
+
+    <!-- Cubo de arame grande dentro da moldura (lembra a impressão 3D) -->
+    <g fill="none" stroke="#C9A56A" stroke-width="1.2" opacity="0.35">
+        <path d="M1480 330 L1584 390 V510 L1480 570 L1376 510 V390 Z" />
+        <path d="M1376 390 L1480 450 L1584 390 M1480 450 V570" />
+        <path d="M1428 360 L1532 420 V540 M1532 360 L1428 420 V540" opacity="0.5" />
+    </g>
+
+    <!-- Hexágonos de arame no canto de cima -->
+    <g fill="none" stroke="#C9A56A" stroke-width="1" opacity="0.45">
+        <path d="M1530 10 L1580 39 V97 L1530 126 L1480 97 V39 Z" />
+        <path d="M1580 97 L1630 126 V184 L1580 213 L1530 184 V126" />
+    </g>
+
+    <!-- Forma verde e círculo no canto de baixo -->
+    <path d="M1600 900 H1370 L1490 792 Q1506 778 1528 778 H1600 Z" fill="url(#verde)" filter="url(#textura)" />
+    <circle cx="1600" cy="845" r="95" fill="url(#destaque)" filter="url(#textura)" />
+</svg>

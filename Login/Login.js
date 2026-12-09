@@ -19,6 +19,10 @@ async function verificarLogin() {
         });
 
         if (resposta.ok) {
+            // Guarda no navegador quem entrou (usado na hora de comprar)
+            let dados = await resposta.json();
+            localStorage.setItem("idCliente", dados.id);
+
             window.location.href = "../Principal/principal.html";
         } else {
             alert("E-mail ou senha incorretos!");

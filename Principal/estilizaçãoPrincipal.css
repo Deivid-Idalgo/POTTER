@@ -78,9 +78,7 @@ body {
 .banner {
     height: 400px;
     width: 100%;
-    background-image: url(../Principal/imgsPrincipal/banner.png);
-    background-size: cover;
-    background-repeat: no-repeat;
+    /* as imagens agora vêm do carrossel (carrossel.css) */
     justify-content: first baseline;
     padding: 50px;
     padding-left: 100px;
@@ -324,5 +322,25 @@ a.produto {
 }
 
 .icone-carrinho:hover {
+    color: #F8D794;
+}
+
+/* Ícone "Meus pedidos" no cabeçalho (mesmo jeito do carrinho) */
+.link-pedidos {
+    display: flex;
+    color: #F8E9CC;
+}
+
+.link-pedidos:hover {
+    color: #F8D794;
+}
+
+/* Ícone de mensagens (propostas de orçamento) no cabeçalho */
+.icone-mensagens {
+    display: flex;
+    color: #F8E9CC;
+}
+
+.icone-mensagens:hover {
     color: #F8D794;
 }

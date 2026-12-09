@@ -1,0 +1,55 @@
+<!-- Imagem do "Produto personalizado" (o produto inventado das propostas de orçamento).
+     Uma estatueta low-poly de gato, verde e dourada, num pedestal. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+    <defs>
+        <radialGradient id="fundo" cx="50%" cy="45%" r="70%">
+            <stop offset="0%" stop-color="#1B3A2E" />
+            <stop offset="100%" stop-color="#08130F" />
+        </radialGradient>
+        <radialGradient id="brilho" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#D9B56A" stop-opacity="0.25" />
+            <stop offset="100%" stop-color="#D9B56A" stop-opacity="0" />
+        </radialGradient>
+    </defs>
+
+    <!-- Fundo e luz atrás da estatueta -->
+    <rect width="600" height="600" fill="url(#fundo)" />
+    <ellipse cx="300" cy="330" rx="220" ry="220" fill="url(#brilho)" />
+
+    <!-- Moldura fina dourada -->
+    <rect x="25" y="25" width="550" height="550" rx="18" fill="none" stroke="#C9A56A" stroke-width="1.5" opacity="0.6" />
+
+    <!-- Pedestal -->
+    <path d="M150 470 V505 A150 30 0 0 0 450 505 V470 Z" fill="#8E6D3C" />
+    <ellipse cx="300" cy="470" rx="150" ry="30" fill="#D9B56A" />
+
+    <!-- Estatueta: cada triângulo é uma face, com um verde diferente -->
+    <g stroke="#173426" stroke-width="1.2" stroke-linejoin="round">
+        <!-- Rabo -->
+        <polygon points="378,455 432,425 446,378 424,382 416,414 372,436" fill="#2F6449" />
+
+        <!-- Corpo -->
+        <polygon points="240,330 300,305 300,390" fill="#3F7A5C" />
+        <polygon points="300,305 360,330 300,390" fill="#2C5C45" />
+        <polygon points="360,330 380,465 300,390" fill="#224A37" />
+        <polygon points="380,465 300,465 300,390" fill="#2A5643" />
+        <polygon points="300,465 220,465 300,390" fill="#36684F" />
+        <polygon points="220,465 240,330 300,390" fill="#4A8866" />
+
+        <!-- Orelhas -->
+        <polygon points="258,222 270,158 296,206" fill="#4A8866" />
+        <polygon points="304,206 330,158 342,222" fill="#2F6449" />
+
+        <!-- Cabeça -->
+        <polygon points="258,222 300,200 300,255" fill="#3F7A5C" />
+        <polygon points="300,200 342,222 300,255" fill="#2F6449" />
+        <polygon points="342,222 352,300 300,255" fill="#25503B" />
+        <polygon points="352,300 300,308 300,255" fill="#2C5C45" />
+        <polygon points="300,308 248,300 300,255" fill="#3A7055" />
+        <polygon points="248,300 258,222 300,255" fill="#4A8866" />
+    </g>
+
+    <!-- Olhos dourados -->
+    <polygon points="276,252 292,245 290,258" fill="#D9B56A" />
+    <polygon points="324,252 308,245 310,258" fill="#D9B56A" />
+</svg>

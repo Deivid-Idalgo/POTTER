@@ -1,0 +1,174 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #0F2A22;
+    background-image: url(../imgsFundo/fundoPedidos.svg);
+    background-size: cover;
+    background-attachment: fixed;
+    color: #F3E6CC;
+    font-family: Georgia, serif;
+    min-height: 100vh; /* a página ocupa no mínimo a tela toda, para o fundo não acabar no meio */
+}
+
+.cabecalho {
+    padding: 20px 8%;
+    background-color: rgba(7, 15, 12, 0.9);
+    border-bottom: 1px solid #3A5A4C;
+}
+
+.logo {
+    width: 170px;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+h1 {
+    font-weight: normal;
+    color: #D9B56A;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #3A5A4C;
+}
+
+/* Cada proposta parece um documento */
+.proposta {
+    margin-bottom: 30px;
+    padding: 30px;
+    border: 1px solid #3A5A4C;
+    border-radius: 12px;
+    background-color: #13342A;
+}
+
+/* Topo: título e situação */
+.topo-proposta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #3A5A4C;
+}
+
+.topo-proposta h2 {
+    margin: 0;
+    font-weight: normal;
+}
+
+.data-proposta {
+    margin: 5px 0 0;
+    color: #A9B5AA;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.situacao {
+    padding: 6px 16px;
+    border-radius: 20px;
+    background-color: #D9B56A;
+    color: #0F2A22;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Imagem à esquerda, texto à direita */
+.corpo-proposta {
+    display: flex;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.imagem-proposta {
+    width: 260px;
+    flex-shrink: 0;
+    text-align: center;
+}
+
+.imagem-proposta img {
+    width: 100%;
+    border: 1px solid #D9B56A;
+    border-radius: 10px;
+}
+
+.imagem-proposta span {
+    color: #A9B5AA;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.texto-proposta {
+    flex: 1;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.texto-proposta p {
+    margin-top: 0;
+}
+
+/* O que o cliente pediu, em destaque */
+.pedido-cliente {
+    padding: 10px 15px;
+    border-left: 3px solid #D9B56A;
+    background-color: #0F2A22;
+    font-style: italic;
+}
+
+.detalhes-proposta {
+    padding-left: 20px;
+}
+
+.detalhes-proposta span {
+    color: #A9B5AA;
+}
+
+/* Valor e botão */
+.rodape-proposta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #3A5A4C;
+}
+
+.valor-proposta {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.botao-aceitar {
+    width: 240px;
+    height: 52px;
+    border: none;
+    border-radius: 26px;
+    background-color: #D9B56A;
+    color: #0F2A22;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.botao-aceitar:hover {
+    background-color: #E8C97F;
+}
+
+.aceita {
+    margin: 0;
+    color: #D9B56A;
+    font-size: 18px;
+}
+
+/* O "Ver orçamento" é um link com cara de botão */
+a.botao-aceitar {
+    display: inline-block;
+    line-height: 52px;
+    text-align: center;
+    text-decoration: none;
+}

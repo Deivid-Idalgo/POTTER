@@ -216,3 +216,27 @@ body {
     border: 1px solid #3A5A4C;
     border-radius: 12px;
 }
+
+/* Cada comentário da lista */
+.comentario {
+    padding: 12px 0;
+    border-bottom: 1px solid #3A5A4C;
+}
+
+.comentario:last-child {
+    border-bottom: none;
+}
+
+.comentario p {
+    margin: 4px 0;
+    font-family: Arial, sans-serif;
+}
+
+.autor-comentario {
+    color: #D9B56A;
+    font-size: 14px;
+}
+
+.sem-comentarios {
+    color: #A9B5AA;
+}

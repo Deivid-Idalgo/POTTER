@@ -1,0 +1,89 @@
+/* =====================================================================
+   CARROSSEL DO BANNER (página principal)
+   As imagens ficam uma em cima da outra; só a que tem a classe "ativo" aparece.
+   ===================================================================== */
+
+/* O banner vira a "moldura" do carrossel */
+.banner {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Cada imagem ocupa o banner inteiro, escondida (opacity 0) */
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s;   /* troca suave entre as imagens */
+}
+
+/* A imagem que está aparecendo agora */
+.slide.ativo {
+    opacity: 1;
+}
+
+/* O título e o subtítulo ficam por cima das imagens */
+.banner h1,
+.banner h3 {
+    position: relative;
+    z-index: 1;
+}
+
+/* ---------- Setas ‹ › ---------- */
+.seta {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #D9B56A;
+    border-radius: 50%;
+    background-color: rgba(7, 15, 12, 0.6);
+    color: #F3E6CC;
+    font-size: 26px;
+    line-height: 40px;
+    cursor: pointer;
+}
+
+.seta:hover {
+    background-color: #D9B56A;
+    color: #0F2A22;
+}
+
+.seta-esquerda {
+    left: 20px;
+}
+
+.seta-direita {
+    right: 20px;
+}
+
+/* ---------- Bolinhas embaixo ---------- */
+.bolinhas {
+    position: absolute;
+    bottom: 18px;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+    text-align: center;
+}
+
+.bolinha {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    margin: 0 5px;
+    border: 1px solid #D9B56A;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* A bolinha da imagem que está aparecendo fica cheia */
+.bolinha.ativo {
+    background-color: #D9B56A;
+}

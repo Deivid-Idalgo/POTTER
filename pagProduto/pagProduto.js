@@ -25,7 +25,7 @@ async function carregarProduto() {
 
 carregarProduto();
 
-// 3. Adicionar ao carrinho
+// 3. Botão "Adicionar ao carrinho"
 // O carrinho fica guardado no navegador (localStorage), numa lista chamada "carrinho".
 function adicionarCarrinho() {
     let carrinho = JSON.parse(localStorage.getItem("carrinho")) || [];
@@ -53,4 +53,88 @@ function adicionarCarrinho() {
 
     localStorage.setItem("carrinho", JSON.stringify(carrinho));
     alert("Produto adicionado ao carrinho!");
+}
+
+// 4. Botão "Comprar agora"
+// Compra SÓ este produto: guarda ele separado do carrinho, numa lista chamada "compraAgora",
+// e abre a finalização com "?agora=1" no endereço.
+function comprarAgora() {
+    let compraAgora = [{
+        id: produto.idProduto,
+        nome: produto.nomeProduto,
+        preco: Number(produto.precoProduto),
+        imagem: produto.imgProduto,
+        quantidade: Number(document.getElementById("quantidade").value)
+    }];
+
+    localStorage.setItem("compraAgora", JSON.stringify(compraAgora));
+    window.location.href = "../finalizarCompra/finalizarCompra.html?agora=1";
+}
+
+// 5. Comentários
+// Busca os comentários deste produto na API e mostra na lista
+async function carregarComentarios() {
+    let resposta = await fetch(API_URL + "/comentarios/" + id);
+    let comentarios = await resposta.json();
+
+    let lista = document.getElementById("listaComentarios");
+    lista.innerHTML = "";
+
+    if (comentarios.length == 0) {
+        lista.innerHTML = '<p class="sem-comentarios">Ainda não há comentários. Seja o primeiro!</p>';
+        return;
+    }
+
+    for (let i = 0; i < comentarios.length; i++) {
+        let comentario = comentarios[i];
+        let data = new Date(comentario.dataComentario).toLocaleDateString("pt-BR");
+
+        // Monta o comentário com createElement e textContent,
+        // assim o que a pessoa escreveu aparece só como texto (não vira HTML)
+        let caixa = document.createElement("div");
+        caixa.className = "comentario";
+
+        let autor = document.createElement("p");
+        autor.className = "autor-comentario";
+        autor.textContent = comentario.nomeCliente + " · " + data;
+
+        let texto = document.createElement("p");
+        texto.textContent = comentario.textoComentario;
+
+        caixa.appendChild(autor);
+        caixa.appendChild(texto);
+        lista.appendChild(caixa);
+    }
+}
+
+carregarComentarios();
+
+// Botão "Comentar": manda o comentário para a API gravar
+async function comentar() {
+    let idCliente = localStorage.getItem("idCliente");
+    let texto = document.getElementById("textoComentario").value.trim();
+
+    if (!idCliente) {
+        alert("Faça login para comentar.");
+        window.location.href = "../Login/Login.html";
+        return;
+    }
+
+    if (texto == "") {
+        alert("Escreva alguma coisa antes de comentar.");
+        return;
+    }
+
+    let resposta = await fetch(API_URL + "/comentario", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ idCliente: idCliente, idProduto: id, texto: texto })
+    });
+
+    if (resposta.ok) {
+        document.getElementById("textoComentario").value = "";
+        carregarComentarios();
+    } else {
+        alert("Não foi possível gravar o comentário.");
+    }
 }

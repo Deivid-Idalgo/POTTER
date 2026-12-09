@@ -1,0 +1,289 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #0F2A22;
+    background-image: url(../imgsFundo/fundoCompra.svg);
+    background-size: cover;
+    background-attachment: fixed;
+    color: #F3E6CC;
+    font-family: Georgia, serif;
+    min-height: 100vh;
+}
+
+.cabecalho {
+    padding: 20px 8%;
+    background-color: rgba(7, 15, 12, 0.9);
+    border-bottom: 1px solid #3A5A4C;
+}
+
+.logo {
+    width: 170px;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+/* ---------- O DOCUMENTO (parece uma folha de papel) ---------- */
+.documento {
+    padding: 50px 60px;
+    background-color: #FBF6EA;
+    color: #1E2B25;
+    border-top: 8px solid #0F2A22;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    font-family: Georgia, serif;
+    line-height: 1.5;
+}
+
+/* Topo do documento: marca à esquerda, número à direita */
+.topo-documento {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #C9A56A;
+}
+
+.marca {
+    margin: 0;
+    color: #0F2A22;
+    font-size: 34px;
+    letter-spacing: 3px;
+}
+
+.marca-sub {
+    margin: 0;
+    color: #8E6D3C;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.numero-documento {
+    text-align: right;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.numero-documento strong {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #0F2A22;
+}
+
+.documento h2 {
+    margin: 30px 0 10px;
+    color: #0F2A22;
+    font-size: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #D8CDB4;
+    padding-bottom: 5px;
+}
+
+.documento p {
+    margin: 4px 0;
+}
+
+.dados {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px 30px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.dados span {
+    color: #6B746E;
+}
+
+.descricao-cliente {
+    padding: 10px 15px;
+    border-left: 3px solid #C9A56A;
+    background-color: #F1E8D3;
+    font-style: italic;
+}
+
+/* Tabela de valores */
+.documento table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.documento th,
+.documento td {
+    padding: 9px 8px;
+    text-align: left;
+    border-bottom: 1px solid #D8CDB4;
+}
+
+.documento th {
+    background-color: #0F2A22;
+    color: #F3E6CC;
+    font-weight: normal;
+}
+
+.documento .direita {
+    text-align: right;
+}
+
+.desconto td {
+    color: #2E7D4F;
+}
+
+.total td {
+    font-size: 18px;
+    font-weight: bold;
+    border-bottom: 2px solid #0F2A22;
+}
+
+.condicoes {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #4A544E;
+    padding-left: 20px;
+}
+
+/* Assinaturas */
+.assinaturas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.assinatura {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.rubrica {
+    min-height: 50px;
+    font-family: "Brush Script MT", "Segoe Script", cursive;
+    font-size: 30px;
+    color: #1F3A8A;
+    border-bottom: 1px solid #1E2B25;
+}
+
+.aguardando {
+    color: #9A9F9B;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 50px;
+}
+
+.codigo {
+    margin-top: 25px;
+    text-align: center;
+    font-family: "Courier New", monospace;
+    font-size: 12px;
+    color: #6B746E;
+}
+
+/* Carimbo "ACEITO" */
+.carimbo {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 6px 18px;
+    border: 3px solid #2E7D4F;
+    border-radius: 6px;
+    color: #2E7D4F;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    letter-spacing: 3px;
+    transform: rotate(-4deg);
+}
+
+/* ---------- AÇÕES (fora do documento) ---------- */
+.acoes {
+    margin-top: 30px;
+    padding: 25px 30px;
+    border: 1px solid #3A5A4C;
+    border-radius: 12px;
+    background-color: #13342A;
+}
+
+.acoes h3 {
+    margin-top: 0;
+    color: #D9B56A;
+    font-weight: normal;
+}
+
+.acoes p {
+    font-family: Arial, sans-serif;
+}
+
+.acoes input[type="file"] {
+    margin: 10px 0 20px;
+    color: #F3E6CC;
+}
+
+.botao {
+    display: inline-block;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 28px;
+    background-color: #D9B56A;
+    color: #0F2A22;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background-color: #E8C97F;
+}
+
+.link-pedidos {
+    margin-left: 20px;
+    color: #D9B56A;
+    font-family: Arial, sans-serif;
+}
+
+/* ---------- PDF: na hora de imprimir, só o documento aparece ---------- */
+@media print {
+    .nao-imprimir {
+        display: none;
+    }
+
+    body {
+        background: white;
+        min-height: 0;
+    }
+
+    main {
+        padding: 0;
+    }
+
+    .documento {
+        box-shadow: none;
+        padding: 20px;
+    }
+
+    /* Mantém as cores (fundo da tabela, borda verde) no PDF */
+    * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
+
+/* Linha do endereço, logo abaixo dos dados do cliente */
+.endereco-doc {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.endereco-doc span {
+    color: #6B746E;
+}

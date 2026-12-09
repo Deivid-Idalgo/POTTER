@@ -5,12 +5,17 @@
 body {
     margin: 0;
     background-color: #0F2A22;
+    background-image: url(../imgsFundo/fundoCarrinho.svg);
+    background-size: cover;
+    background-attachment: fixed;
     color: #F3E6CC;
     font-family: Georgia, serif;
+    min-height: 100vh; /* a página ocupa no mínimo a tela toda, para o fundo não acabar no meio */
 }
 
 .cabecalho {
     padding: 20px 8%;
+    background-color: rgba(7, 15, 12, 0.9);
     border-bottom: 1px solid #3A5A4C;
 }
 
@@ -20,12 +25,23 @@ body {
 
 main {
     max-width: 900px;
-    margin: 40px auto;
-    padding: 0 24px;
+    margin: 0 auto;
+    padding: 40px 24px;
 }
 
 h1 {
     font-weight: normal;
+    color: #D9B56A;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #3A5A4C;
+}
+
+/* Caixa com a lista de produtos */
+#listaCarrinho {
+    padding: 5px 25px;
+    background-color: #13342A;
+    border: 1px solid #3A5A4C;
+    border-radius: 12px;
 }
 
 /* Cada produto do carrinho */
@@ -35,6 +51,11 @@ h1 {
     gap: 20px;
     padding: 15px 0;
     border-bottom: 1px solid #3A5A4C;
+}
+
+/* O último produto não precisa da linha embaixo */
+.item:last-child {
+    border-bottom: none;
 }
 
 .item img {
@@ -73,6 +94,10 @@ h1 {
 }
 
 .botao-comprar {
+    display: inline-block;
+    line-height: 56px;
+    text-align: center;
+    text-decoration: none;
     width: 260px;
     height: 56px;
     border: none;
@@ -81,4 +106,8 @@ h1 {
     color: #0F2A22;
     font-size: 20px;
     cursor: pointer;
+}
+
+.botao-comprar:hover {
+    background-color: #E8C97F;
 }
