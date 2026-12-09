@@ -1,0 +1,296 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #06110e;
+    color: #F8F4DF;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.cabecalho {
+    height: 100px;
+    width: 100%;
+    background-color: #07120f;
+    border-bottom: 1px solid #809076;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+    padding-bottom: 5px;
+}
+
+.cabecalho h3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100px;
+    height: 50px;
+
+    border: 2px solid #F8D794;
+    border-radius: 15px;
+}
+
+.banner-personalizacao {
+    min-height: 280px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #809076;
+}
+
+.banner-personalizacao img {
+    width: 600px;
+    height: auto;
+    margin-right: 50px;
+}
+
+.texto-banner {
+    max-width: 550px;
+    border-left: 3px solid #F8D794;
+    padding-left: 25px;
+    margin-left: 70px;
+}
+
+.texto-banner h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin-bottom: 12px;
+    color: #F8F4DF;
+}
+
+.texto-banner span {
+    color: #F8D794;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.texto-banner p {
+    color: #c7c5b5;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-top: 22px;
+}
+
+.area-personalizacao {
+    max-width: 1450px;
+    margin: 0 auto;
+    padding: 90px 7%;
+}
+
+.conteudo-formulario {
+    display: grid;
+    grid-template-columns: 0.85fr 1.4fr;
+    gap: 20px;
+}
+
+.card-imagem,
+.card-detalhes {
+    background-color: rgba(15, 29, 24, 0.85);
+    border: 1px solid #9b8050;
+    border-radius: 14px;
+    padding: 30px;
+}
+
+.card-imagem h2,
+.card-detalhes h2 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin-bottom: 25px;
+    color: #F8F4DF;
+}
+
+.area-upload {
+    border-radius: 12px;
+    min-height: 260px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    transition: 0.3s;
+}
+
+.area-upload:hover {
+    background-color: rgba(248, 215, 148, 0.05);
+    border-color: #F8D794;
+}
+
+.upload-label {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 25px;
+}
+
+.icone-upload {
+    font-size: 65px;
+    color: #F8D794;
+}
+
+.upload-label p {
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+.upload-label span {
+    color: #c5a15d;
+}
+
+.botao-arquivo {
+    border: 2px solid #F8D794;
+    border-radius: 9px;
+    padding: 12px 25px;
+    color: #F8D794;
+    transition: 0.3s;
+}
+
+.botao-arquivo:hover {
+    background-color: #F8D794;
+    color: #111A19;
+}
+
+#imagemProduto {
+    display: none;
+}
+
+.formatos {
+    text-align: center;
+    color: #999b91;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+#descricao {
+    width: 100%;
+    height: 110px;
+    resize: vertical;
+
+    background-color: #0b1915;
+    border: 1px solid #526054;
+    border-radius: 10px;
+
+    padding: 16px;
+    color: white;
+
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+#descricao:focus {
+    border-color: #F8D794;
+}
+
+#descricao::placeholder {
+    color: #777e75;
+}
+
+.contador {
+    text-align: right;
+    color: #999b91;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+
+.caracteristicas {
+    border-top: 1px solid #526054;
+    margin-top: 30px;
+    padding-top: 25px;
+}
+
+.campos-caracteristicas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.campo label {
+    color: #F8D794;
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+.campo select {
+    width: 100%;
+    padding: 12px;
+
+    background-color: #0b1915;
+    color: #d9d9d0;
+
+    border: 1px solid #526054;
+    border-radius: 9px;
+
+    outline: none;
+    cursor: pointer;
+}
+
+.campo select:focus {
+    border-color: #F8D794;
+}
+
+.campo select option {
+    background-color: #111A19;
+    color: white;
+}
+
+.area-envio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 25px;
+    gap: 15px;
+}
+
+.area-envio button {
+    width: 300px;
+    padding: 17px;
+
+    background-color: #F8D794;
+    color: #111A19;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.area-envio button:hover {
+    background-color: #e9bd6d;
+    transform: translateY(-2px);
+}
+
+.area-envio p {
+    color: #c5a15d;
+    font-size: 14px;
+}

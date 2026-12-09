@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produto | Potter</title>
+    <link rel="stylesheet" href="estilisaçãoPagProduto.css">
+</head>
+
+<body>
+
+    <!-- 1. CABEÇALHO -->
+    <header class="cabecalho">
+
+        <a href="../Principal/principal.html">
+            <img class="logo" src="../Principal/imgsPrincipal/LogotipoPOTTER.png" alt="Potter">
+        </a>
+
+        <div class="busca">
+            <input type="text" placeholder="Buscar produtos...">
+            <button type="button">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <circle cx="10.5" cy="10.5" r="6.5" />
+                    <line x1="15.5" y1="15.5" x2="21" y2="21" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Carrinho: abre a página do carrinho -->
+        <a href="../carrinho/carrinho.html" class="carrinho">
+            <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h3l2.5 12h11L21 7H6.2" />
+                <circle cx="9.5" cy="19.5" r="1.5" />
+                <circle cx="17.5" cy="19.5" r="1.5" />
+            </svg>
+        </a>
+
+    </header>
+
+    <main>
+
+        <!-- 2. PRODUTO (preenchido pelo pagProduto.js) -->
+        <section class="produto">
+
+            <div class="imagem-produto">
+                <img id="imagemProduto" src="" alt="">
+            </div>
+
+            <div class="informacoes">
+
+                <h1 id="nomeProduto"></h1>
+
+                <p class="avaliacao">
+                    <span class="estrela">★</span>
+                    <span id="notaProduto"></span>
+                    <span class="qnt-avaliacoes" id="avaliacoesProduto"></span>
+                </p>
+
+                <p class="preco" id="precoProduto"></p>
+
+                <div class="frete">
+                    <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M2 3h3l2.5 12h11L21 7H6.2" />
+                        <circle cx="9.5" cy="19.5" r="1.5" />
+                        <circle cx="17.5" cy="19.5" r="1.5" />
+                    </svg>
+                    <p>Frete grátis acima de R$ 10,00</p>
+                </div>
+
+                <hr>
+
+                <div class="quantidade">
+                    <label for="quantidade">Quantidade:</label>
+                    <select id="quantidade">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                        <option>8</option>
+                        <option>9</option>
+                        <option>10</option>
+                    </select>
+                </div>
+
+                <button type="button" class="botao-comprar">Comprar agora</button>
+                <button type="button" class="botao-carrinho" onclick="adicionarCarrinho()">Adicionar ao carrinho</button>
+
+            </div>
+
+        </section>
+
+        <!-- 3. COMENTÁRIOS -->
+        <section class="comentarios">
+
+            <h2>Comentários</h2>
+
+            <textarea placeholder="Escreva seu comentário..."></textarea>
+            <button type="button" class="botao-comentar">Comentar</button>
+
+            <!-- Aqui vão aparecer os comentários -->
+            <div class="lista-comentarios"></div>
+
+        </section>
+
+    </main>
+
+    <script src="pagProduto.js"></script>
+
+</body>
+
+</html>

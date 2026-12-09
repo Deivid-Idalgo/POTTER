@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #0F2A22;
+    color: #F3E6CC;
+    font-family: Georgia, serif;
+}
+
+.cabecalho {
+    padding: 20px 8%;
+    border-bottom: 1px solid #3A5A4C;
+}
+
+.logo {
+    width: 170px;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 24px;
+}
+
+h1 {
+    font-weight: normal;
+}
+
+/* Cada produto do carrinho */
+.item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #3A5A4C;
+}
+
+.item img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border: 1px solid #D9B56A;
+    border-radius: 8px;
+}
+
+.item .nome {
+    flex: 1;
+    font-size: 18px;
+}
+
+.item .quantidade {
+    color: #A9B5AA;
+}
+
+.item .subtotal {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Total e botão de comprar */
+.total {
+    text-align: right;
+    margin-top: 25px;
+}
+
+.total p {
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.botao-comprar {
+    width: 260px;
+    height: 56px;
+    border: none;
+    border-radius: 28px;
+    background-color: #D9B56A;
+    color: #0F2A22;
+    font-size: 20px;
+    cursor: pointer;
+}

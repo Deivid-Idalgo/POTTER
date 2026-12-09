@@ -38,11 +38,17 @@
 
                 <input type="text" placeholder="Nome completo" id="nomeCad">
 
+                <input type="text" placeholder="CPF (só números)" id="cpfCad" maxlength="11">
+
+                <input type="text" placeholder="CEP (só números)" id="cepCad" maxlength="8">
+
+                <input type="tel" placeholder="Telefone" id="telefoneCad" maxlength="20">
+
                 <input type="password" placeholder="Senha" id="senhaCad">
 
                 <input type="password" placeholder="Confirmar senha" id="confirSenCad">
 
-                <button onclick="verificarSenha()">Cadastrar →</button>
+                <button type="button" onclick="verificarSenha()">Cadastrar →</button>
             </form>
 
             <div class="divisor">

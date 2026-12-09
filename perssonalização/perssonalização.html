@@ -1,13 +1,181 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Personalize seu produto | POTTER</title>
+    <link rel="stylesheet" href="personalizar.css">
+    <link rel="stylesheet" href="perssonalização.css">
 </head>
+
 <body>
 
-    <h1>perssonalizar</h1>
-    
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+
+            <img src="../perssonalização/persso.img/LogotipoPOTTER.png" alt="Logo POTTER" class="logo">
+
+        <a href="../Principal/principal.html">
+            <h3>voltar</h3>
+        </a>
+
+
+    </header>
+
+
+    <main>
+
+        <!-- APRESENTAÇÃO -->
+        <section class="banner-personalizacao">
+
+            <div class="texto-banner">
+                <h1>Personalize seu produto</h1>
+
+                <span>TRANSFORME SUA IDEIA EM REALIDADE</span>
+
+                <p>
+                    Envie uma imagem, descreva o que deseja
+                    e nos conte as características do seu
+                    item personalizado.
+                </p>
+            </div>
+
+            <img src="../perssonalização/persso.img/gatoimpresso.png" alt="">
+
+        </section>
+
+
+        <!-- FORMULÁRIO -->
+        <section class="area-personalizacao">
+
+            <form id="formPersonalizacao">
+
+                <div class="conteudo-formulario">
+
+                    <div class="card-imagem">
+
+                        <h2>Envie uma referência</h2>
+
+                        <div class="area-upload">
+
+                            <label for="imagemProduto" class="upload-label">
+
+                                <span class="icone-upload">↑</span>
+
+                                <p>Arraste uma imagem aqui</p>
+
+                                <span>ou</span>
+
+                                <span class="botao-arquivo">
+                                    Selecionar arquivo
+                                </span>
+
+                            </label>
+
+                            <input type="file" id="imagemProduto" name="imagemProduto"
+                                accept="image/png, image/jpeg, image/webp">
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="card-detalhes">
+
+                        <h2>Descreva seu projeto</h2>
+
+                        <textarea id="descricao" name="descricao" maxlength="500"
+                            placeholder="Conte-nos o que você deseja..."></textarea>
+
+                        <div class="contador">
+                            <span>Máximo de 500 caracteres</span>
+                        </div>
+
+
+                        <!-- CARACTERÍSTICAS -->
+                        <div class="caracteristicas">
+
+                            <h2>Características do produto</h2>
+
+                            <div class="campos-caracteristicas">
+
+                                <!-- COR -->
+                                <div class="campo">
+
+                                    <label for="cor">Cor desejada</label>
+
+                                    <select id="cor" name="cor">
+                                        <option value="">Selecione uma cor</option>
+                                        <option value="Preto">Preto</option>
+                                        <option value="Branco">Branco</option>
+                                        <option value="Verde">Verde</option>
+                                        <option value="Vermelho">Vermelho</option>
+                                        <option value="Azul">Azul</option>
+                                        <option value="Amarelo">Amarelo</option>
+                                        <option value="Outra">Outra</option>
+                                    </select>
+
+                                </div>
+
+
+                                <div class="campo">
+
+                                    <label for="tamanho">Tamanho</label>
+
+                                    <select id="tamanho" name="tamanho">
+                                        <option value="">Selecione um tamanho</option>
+                                        <option value="Pequeno">Pequeno</option>
+                                        <option value="Médio">Médio</option>
+                                        <option value="Grande">Grande</option>
+                                        <option value="Personalizado">Personalizado</option>
+                                    </select>
+
+                                </div>
+
+
+                                <div class="campo">
+
+                                    <label for="material">Material</label>
+
+                                    <select id="material" name="material">
+                                        <option value="">Selecione um material</option>
+                                        <option value="PLA">PLA</option>
+                                        <option value="ABS">ABS</option>
+                                        <option value="PETG">PETG</option>
+                                        <option value="Outro">Outro</option>
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ENVIO -->
+                <div class="area-envio">
+
+                    <button type="submit" id="enviarSolicitacao">
+                        Enviar solicitação →
+                    </button>
+
+                    <p>
+                        Entraremos em contato em breve com mais detalhes.
+                    </p>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
 </body>
+
 </html>

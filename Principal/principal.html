@@ -17,10 +17,27 @@
                 <img src="../Principal/imgsPrincipal/LogotipoPOTTER.png" alt="">
             </div>
 
-            <div class="icones">
-                <img src="../Principal/imgsPrincipal/icon_lupa.png" alt="" style="border-radius: 60px;">
-                <img src="../Principal/imgsPrincipal/icon.png" alt="">
-                <img src="../Principal/imgsPrincipal/icon.png" alt="">
+            <div class="lado-direito">
+
+                <div class="pesquisa">
+                    <input type="text" id="campoPesquisa" placeholder="Pesquisar produtos..." oninput="pesquisar()">
+                    <button type="button" onclick="pesquisar()">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                            <circle cx="10.5" cy="10.5" r="6.5" />
+                            <line x1="15.5" y1="15.5" x2="21" y2="21" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Carrinho: abre a página do carrinho -->
+                <a href="../carrinho/carrinho.html" class="icone-carrinho">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M2 3h3l2.5 12h11L21 7H6.2" />
+                        <circle cx="9.5" cy="19.5" r="1.5" />
+                        <circle cx="17.5" cy="19.5" r="1.5" />
+                    </svg>
+                </a>
+
             </div>
         </div>
     </header>
@@ -33,29 +50,28 @@
 
         <section class="servicos">
 
-            <p class="subtitulo">NOSSOS SERVIÇOS</p>
-            <h2>Três caminhos, infinitas possibilidades.</h2>
+            <h2>conheça nossas duas principais opções para sua necessidade</h2>
 
             <div class="cards-servicos">
 
 
                 <div class="card personalize">
-                    <img src="../Principal/imgsPrincipal/perssonalizados.png" alt="Vaso impresso em 3D">
+                    <a href="../perssonalização/perssonalização.html">
+                        <img src="../Principal/imgsPrincipal/perssonalizados.png" alt="Vaso impresso em 3D">
 
-                    <div class="conteudo">
-                        <h3>Personalize</h3>
-                        <p>Envie sua ideia ou imagem.</p>
-                        <a href="../perssonalização/perssonalização.html">Criar peça →</a>
-                    </div>
+                        <div class="conteudo">
+                            <h3>Personalize</h3>
+                        </div>
                 </div>
-
+                </a>
+                
                 <div class="card lotes">
+                    <a href="lotes.html">
                     <img src="../Principal/imgsPrincipal/loteimpressão.png" alt="Chaveiros impressos em 3D">
 
                     <div class="conteudo">
-                        <h3>Grandes lotes</h3>
-                        <p>Encomendas para empresas.</p>
-                        <a href="lotes.html">Saiba mais →</a>
+                        <h3>Grandes lotes</h3>  
+                        </a>
                     </div>
                 </div>
 
@@ -63,254 +79,194 @@
 
         </section>
 
-        <section class="catalago">
+        <!-- CATEGORIAS: cada uma abre a página secaoProdutos com o tipo no endereço -->
+        <section class="categorias">
 
-            <div class="grade-produtos">
+            <h2>Categorias</h2>
 
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/miniatura_The_Knight.png" alt="Produto 1">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">miniatura The Knight</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.9</span></div>
-                        <div class="preco-produto"><small>R$</small> 40,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
+            <div class="grade-categorias">
 
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/gojofunco.png" alt="Produto 2">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">funco pop Satoru Gojo</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.8</span></div>
-                        <div class="preco-produto"><small>R$</small> 35,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
+                <a class="categoria" href="../secaoProdutos/secaoProdutos.html?tipo=colecionaveis">
+                    <div class="icone-categoria"><img src="icons/colecionaveis.png" alt=""></div>
+                    <p>Colecionáveis</p>
+                </a>
 
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/portapapeltolha.png" alt="Produto 3">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">Letreiro decorativo</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.9</span></div>
-                        <div class="preco-produto"><small>R$</small> 39,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
+                <a class="categoria" href="../secaoProdutos/secaoProdutos.html?tipo=decoracao">
+                    <div class="icone-categoria"><img src="icons/decoracao.png" alt=""></div>
+                    <p>Decoração</p>
+                </a>
 
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/portalapisdequeijo.png" alt="Produto 4">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">porta lápis em formato de queijo</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.7</span></div>
-                        <div class="preco-produto"><small>R$</small> 20,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
+                <a class="categoria" href="../secaoProdutos/secaoProdutos.html?tipo=chaveiros">
+                    <div class="icone-categoria"><img src="icons/chaveiros.png" alt=""></div>
+                    <p>Chaveiros</p>
+                </a>
 
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/luffyfunco.png" alt="Produto 5">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">funco do Luffy</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.8</span></div>
-                        <div class="preco-produto"><small>R$</small> 40,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
+                <a class="categoria" href="../secaoProdutos/secaoProdutos.html?tipo=cozinha">
+                    <div class="icone-categoria"><img src="icons/cozinha.png" alt=""></div>
+                    <p>Cozinha</p>
+                </a>
 
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/funcozoro.png" alt="Produto 6">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">funco do Zoro</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.9</span></div>
-                        <div class="preco-produto"><small>R$</small> 40,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
+                <a class="categoria" href="../secaoProdutos/secaoProdutos.html?tipo=escritorio">
+                    <div class="icone-categoria"><img src="icons/escritorio.png" alt=""></div>
+                    <p>Escritório</p>
+                </a>
 
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/dispensadorpolvo.png" alt="Produto 7">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">dispensador polvo</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.8</span></div>
-                        <div class="preco-produto"><small>R$</small> 30,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
-
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/chaveiroesqueleto.png" alt="Produto 8">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">chaveiro de esqueleto</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.7</span></div>
-                        <div class="preco-produto"><small>R$</small> 6,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
-
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/chaveiroDeTubarão.png" alt="Produto 9">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">chaveiro de tubarão</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.9</span></div>
-                        <div class="preco-produto"><small>R$</small> 6,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
-
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/chaveirocristão.png" alt="Produto 10">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">chaveiro de cruz</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.8</span></div>
-                        <div class="preco-produto"><small>R$</small> 6,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
-
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/canecasdecolunaespinhal.png" alt="Produto 11">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">copos em formato de coluna espinhal</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.9</span></div>
-                        <div class="preco-produto"><small>R$</small> 19,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
-
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/amongus.png" alt="Produto 12">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">decoração de impostor among us</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">5.0</span></div>
-                        <div class="preco-produto"><small>R$</small> 40,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
-
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/portaovos.png" alt="Produto 13">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">porta ovos</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.8</span></div>
-                        <div class="preco-produto"><small>R$</small> 32,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
-
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/portacopossquirtle.png" alt="Produto 14">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">porta copos squirtle</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.7</span></div>
-                        <div class="preco-produto"><small>R$</small> 36,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
-
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/polvoarticulado.png" alt="Produto 15">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">polvo decorativo</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.9</span></div>
-                        <div class="preco-produto"><small>R$</small> 42,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
-
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/fruteiras.png" alt="Produto 16">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">fruteira</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.8</span></div>
-                        <div class="preco-produto"><small>R$</small> 28,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
-
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/figurenezuco.png" alt="Produto 17">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">figure Nezuco Demon Slayer</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.9</span></div>
-                        <div class="preco-produto"><small>R$</small> 39,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
-
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/apoiadordefonegato.png" alt="Produto 18">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">apoiador de fone de gatinho</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.8</span></div>
-                        <div class="preco-produto"><small>R$</small> 89,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
-
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/figurehutao.png" alt="Produto 19">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">figure Hutao Genshim Impact</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.7</span></div>
-                        <div class="preco-produto"><small>R$</small> 90,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
-
-                <div class="produto">
-                    <div class="imagem-produto">
-                        <img src="../Principal/imgsProdutos/dispenserbaleia.png" alt="Produto 20">
-                    </div>
-                    <div class="informacoes-produto">
-                        <h3 class="nome-produto">dispenser em formato de baleia</h3>
-                        <div class="avaliacao-produto">★★★★★ <span class="nota-produto">4.9</span></div>
-                        <div class="preco-produto"><small>R$</small> 15,90</div>
-                        <p class="detalhe-produto">Preço à vista</p>
-                    </div>
-                </div>
+                <a class="categoria" href="../secaoProdutos/secaoProdutos.html?tipo=suportes">
+                    <div class="icone-categoria"><img src="icons/suportes.png" alt=""></div>
+                    <p>Suportes</p>
+                </a>
 
             </div>
+
+        </section>
+
+        <!-- CATÁLOGO: a ordem dos cards é embaralhada pelo catalogo.js -->
+        <section class="catalogo">
+
+            <h2>Catálogo</h2>
+
+            <div class="grade-produtos" id="gradeProdutos">
+
+                <a class="produto" id="produto1" href="../pagProduto/pagProduto.html?id=1">
+                    <img src="../Principal/imgsProdutos/miniatura_The_Knight.png" alt="miniatura The Knight">
+                    <h3 class="nome-produto">miniatura The Knight</h3>
+                    <p class="preco-produto">R$ 40,90</p>
+                </a>
+
+                <a class="produto" id="produto2" href="../pagProduto/pagProduto.html?id=2">
+                    <img src="../Principal/imgsProdutos/gojofunco.png" alt="funco pop Satoru Gojo">
+                    <h3 class="nome-produto">funco pop Satoru Gojo</h3>
+                    <p class="preco-produto">R$ 35,90</p>
+                </a>
+
+                <a class="produto" id="produto3" href="../pagProduto/pagProduto.html?id=3">
+                    <img src="../Principal/imgsProdutos/luffyfunco.png" alt="funco do Luffy">
+                    <h3 class="nome-produto">funco do Luffy</h3>
+                    <p class="preco-produto">R$ 40,90</p>
+                </a>
+
+                <a class="produto" id="produto4" href="../pagProduto/pagProduto.html?id=4">
+                    <img src="../Principal/imgsProdutos/funcozoro.png" alt="funco do Zoro">
+                    <h3 class="nome-produto">funco do Zoro</h3>
+                    <p class="preco-produto">R$ 40,90</p>
+                </a>
+
+                <a class="produto" id="produto5" href="../pagProduto/pagProduto.html?id=5">
+                    <img src="../Principal/imgsProdutos/figurenezuco.png" alt="figure Nezuko Demon Slayer">
+                    <h3 class="nome-produto">figure Nezuko Demon Slayer</h3>
+                    <p class="preco-produto">R$ 39,90</p>
+                </a>
+
+                <a class="produto" id="produto6" href="../pagProduto/pagProduto.html?id=6">
+                    <img src="../Principal/imgsProdutos/figurehutao.png" alt="figure Hu Tao Genshin Impact">
+                    <h3 class="nome-produto">figure Hu Tao Genshin Impact</h3>
+                    <p class="preco-produto">R$ 90,90</p>
+                </a>
+
+                <a class="produto" id="produto7" href="../pagProduto/pagProduto.html?id=7">
+                    <img src="../Principal/imgsProdutos/amongus.png" alt="decoração impostor Among Us">
+                    <h3 class="nome-produto">decoração impostor Among Us</h3>
+                    <p class="preco-produto">R$ 40,90</p>
+                </a>
+
+                <a class="produto" id="produto8" href="../pagProduto/pagProduto.html?id=8">
+                    <img src="../Principal/imgsProdutos/polvoarticulado.png" alt="polvo decorativo articulado">
+                    <h3 class="nome-produto">polvo decorativo articulado</h3>
+                    <p class="preco-produto">R$ 42,90</p>
+                </a>
+
+                <a class="produto" id="produto9" href="../pagProduto/pagProduto.html?id=9">
+                    <img src="../Principal/imgsProdutos/chaveiroesqueleto.png" alt="chaveiro de esqueleto">
+                    <h3 class="nome-produto">chaveiro de esqueleto</h3>
+                    <p class="preco-produto">R$ 6,90</p>
+                </a>
+
+                <a class="produto" id="produto10" href="../pagProduto/pagProduto.html?id=10">
+                    <img src="../Principal/imgsProdutos/chaveiroDeTubarão.png" alt="chaveiro de tubarão">
+                    <h3 class="nome-produto">chaveiro de tubarão</h3>
+                    <p class="preco-produto">R$ 6,90</p>
+                </a>
+
+                <a class="produto" id="produto11" href="../pagProduto/pagProduto.html?id=11">
+                    <img src="../Principal/imgsProdutos/chaveirocristão.png" alt="chaveiro de cruz">
+                    <h3 class="nome-produto">chaveiro de cruz</h3>
+                    <p class="preco-produto">R$ 6,90</p>
+                </a>
+
+                <a class="produto" id="produto12" href="../pagProduto/pagProduto.html?id=12">
+                    <img src="../Principal/imgsProdutos/portapapeltolha.png" alt="porta papel toalha">
+                    <h3 class="nome-produto">porta papel toalha</h3>
+                    <p class="preco-produto">R$ 39,90</p>
+                </a>
+
+                <a class="produto" id="produto13" href="../pagProduto/pagProduto.html?id=13">
+                    <img src="../Principal/imgsProdutos/portaovos.png" alt="porta ovos">
+                    <h3 class="nome-produto">porta ovos</h3>
+                    <p class="preco-produto">R$ 32,90</p>
+                </a>
+
+                <a class="produto" id="produto14" href="../pagProduto/pagProduto.html?id=14">
+                    <img src="../Principal/imgsProdutos/fruteiras.png" alt="fruteira">
+                    <h3 class="nome-produto">fruteira</h3>
+                    <p class="preco-produto">R$ 28,90</p>
+                </a>
+
+                <a class="produto" id="produto15" href="../pagProduto/pagProduto.html?id=15">
+                    <img src="../Principal/imgsProdutos/portacopossquirtle.png" alt="porta copos Squirtle">
+                    <h3 class="nome-produto">porta copos Squirtle</h3>
+                    <p class="preco-produto">R$ 36,90</p>
+                </a>
+
+                <a class="produto" id="produto16" href="../pagProduto/pagProduto.html?id=16">
+                    <img src="../Principal/imgsProdutos/canecasdecolunaespinhal.png" alt="copos coluna espinhal">
+                    <h3 class="nome-produto">copos coluna espinhal</h3>
+                    <p class="preco-produto">R$ 19,90</p>
+                </a>
+
+                <a class="produto" id="produto17" href="../pagProduto/pagProduto.html?id=17">
+                    <img src="../Principal/imgsProdutos/dispensadorpolvo.png" alt="dispensador de bebida polvo">
+                    <h3 class="nome-produto">dispensador de bebida polvo</h3>
+                    <p class="preco-produto">R$ 30,90</p>
+                </a>
+
+                <a class="produto" id="produto18" href="../pagProduto/pagProduto.html?id=18">
+                    <img src="../Principal/imgsProdutos/dispenserbaleia.png" alt="dispenser em formato de baleia">
+                    <h3 class="nome-produto">dispenser em formato de baleia</h3>
+                    <p class="preco-produto">R$ 15,90</p>
+                </a>
+
+                <a class="produto" id="produto19" href="../pagProduto/pagProduto.html?id=19">
+                    <img src="../Principal/imgsProdutos/portalapisdequeijo.png" alt="porta lápis de queijo">
+                    <h3 class="nome-produto">porta lápis de queijo</h3>
+                    <p class="preco-produto">R$ 20,90</p>
+                </a>
+
+                <a class="produto" id="produto20" href="../pagProduto/pagProduto.html?id=20">
+                    <img src="../Principal/imgsProdutos/marcapaginadetubarão.png" alt="marca-página monstro do lago">
+                    <h3 class="nome-produto">marca-página monstro do lago</h3>
+                    <p class="preco-produto">R$ 18,90</p>
+                </a>
+
+                <a class="produto" id="produto21" href="../pagProduto/pagProduto.html?id=21">
+                    <img src="../Principal/imgsProdutos/apoiadordefonegato.png" alt="apoiador de fone de gatinho">
+                    <h3 class="nome-produto">apoiador de fone de gatinho</h3>
+                    <p class="preco-produto">R$ 89,90</p>
+                </a>
+
+                <a class="produto" id="produto22" href="../pagProduto/pagProduto.html?id=22">
+                    <img src="../Principal/imgsProdutos/apoiadordefoneestatua.png" alt="apoiador de fone estátua Moai">
+                    <h3 class="nome-produto">apoiador de fone estátua Moai</h3>
+                    <p class="preco-produto">R$ 79,90</p>
+                </a>
+
+            </div>
+
         </section>
 
     </main>
+
+    <script src="script.js"></script>
+    <script src="catalogo.js"></script>
 
 </body>
 

@@ -1,27 +1,29 @@
-function verificarLogin() {
+// Endereço da API. Troque quando a API estiver instalada.
+const API_URL = "http://localhost:3000";
+
+async function verificarLogin() {
     let gmail = document.getElementById("gmailLogin").value;
     let senha = document.getElementById("senhaLogin").value;
 
-    let gmailSalvo = "";
-    let senhaSalva = "";
-
-    let cookies = document.cookie.split("; ");
-
-    for (let i = 0; i < cookies.length; i++) {
-        let partes = cookies[i].split("=");
-
-        if (partes[0] == "gmail") {
-            gmailSalvo = decodeURIComponent(partes.slice(1).join("="));
-        }
-
-        if (partes[0] == "senha") {
-            senhaSalva = decodeURIComponent(partes.slice(1).join("="));
-        }
+    if (gmail == "" || senha == "") {
+        alert("Preencha todos os campos!");
+        return;
     }
 
-    if (gmail == gmailSalvo && senha == senhaSalva && gmailSalvo != "" && senhaSalva != "") {
-        window.location.href = "../Principal/principal.html";
-    } else {
-        alert("E-mail ou senha incorretos!");
+    // Pergunta para a API se o e-mail e a senha estão certos.
+    try {
+        let resposta = await fetch(API_URL + "/login", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ email: gmail, senha: senha })
+        });
+
+        if (resposta.ok) {
+            window.location.href = "../Principal/principal.html";
+        } else {
+            alert("E-mail ou senha incorretos!");
+        }
+    } catch (erro) {
+        alert("Não foi possível conectar à API.");
     }
 }

@@ -1,0 +1,218 @@
+* {
+    box-sizing: border-box;
+}
+
+/* Fundo da página.
+   Quando tiver a imagem de fundo, coloque ela na pasta pagProduto e troque a linha abaixo, por exemplo:
+   background-image: url(fundo.png); */
+body {
+    margin: 0;
+    background-color: #0F2A22;
+    background-size: cover;
+    background-attachment: fixed;
+    color: #F3E6CC;
+    font-family: Georgia, serif;
+}
+
+/* ---------- 1. CABEÇALHO ---------- */
+.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 20px 8%;
+    border-bottom: 1px solid #3A5A4C;
+}
+
+.logo {
+    width: 170px;
+}
+
+.busca {
+    flex: 1;
+    max-width: 700px;
+    display: flex;
+    height: 52px;
+    border: 1px solid #D9B56A;
+    border-radius: 26px;
+    overflow: hidden;
+}
+
+.busca input {
+    flex: 1;
+    padding: 0 22px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #F3E6CC;
+    font-size: 16px;
+}
+
+.busca input::placeholder {
+    color: #A9B5AA;
+}
+
+.busca button {
+    width: 72px;
+    border: none;
+    background-color: #D9B56A;
+    color: #0F2A22;
+    cursor: pointer;
+}
+
+.carrinho {
+    border: none;
+    background: transparent;
+    color: #F3E6CC;
+    cursor: pointer;
+}
+
+/* ---------- 2. PRODUTO ---------- */
+.produto {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 24px;
+    display: flex;
+    gap: 60px;
+}
+
+.imagem-produto {
+    flex: 1;
+}
+
+.imagem-produto img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    border: 1px solid #D9B56A;
+    border-radius: 12px;
+}
+
+.informacoes {
+    flex: 1;
+}
+
+.informacoes h1 {
+    margin: 0;
+    font-size: 42px;
+    font-weight: normal;
+}
+
+.avaliacao {
+    font-size: 18px;
+}
+
+.estrela {
+    color: #D9B56A;
+    font-size: 24px;
+}
+
+.qnt-avaliacoes {
+    color: #A9B5AA;
+}
+
+.preco {
+    margin: 10px 0;
+    font-family: Arial, sans-serif;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.frete {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.frete p {
+    font-size: 18px;
+}
+
+.informacoes hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #3A5A4C;
+}
+
+.quantidade {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 18px;
+}
+
+.quantidade select {
+    padding: 8px 18px;
+    border: 1px solid #D9B56A;
+    border-radius: 20px;
+    background-color: #0F2A22;
+    color: #F3E6CC;
+    font-size: 16px;
+}
+
+.botao-comprar,
+.botao-carrinho {
+    display: block;
+    width: 100%;
+    height: 56px;
+    margin-top: 20px;
+    border-radius: 28px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.botao-comprar {
+    border: none;
+    background-color: #D9B56A;
+    color: #0F2A22;
+}
+
+.botao-carrinho {
+    border: 1px solid #F3E6CC;
+    background: transparent;
+    color: #F3E6CC;
+}
+
+/* ---------- 3. COMENTÁRIOS ---------- */
+.comentarios {
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    padding: 30px 24px;
+    border-top: 1px solid #3A5A4C;
+}
+
+.comentarios h2 {
+    font-weight: normal;
+}
+
+.comentarios textarea {
+    width: 100%;
+    height: 110px;
+    padding: 15px;
+    border: 1px solid #D9B56A;
+    border-radius: 12px;
+    background-color: #0B211B;
+    color: #F3E6CC;
+    font-size: 16px;
+    resize: vertical;
+}
+
+.botao-comentar {
+    margin-top: 12px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 24px;
+    background-color: #D9B56A;
+    color: #0F2A22;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Área onde os comentários vão aparecer */
+.lista-comentarios {
+    min-height: 150px;
+    margin-top: 25px;
+    padding: 15px;
+    border: 1px solid #3A5A4C;
+    border-radius: 12px;
+}
